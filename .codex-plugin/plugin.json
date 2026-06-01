@@ -1,0 +1,22 @@
+{
+  "name": "auralogs-codex",
+  "version": "0.1.0",
+  "description": "Codex plugin for installing Auralogs SDKs and connecting agents to production logs.",
+  "author": {
+    "name": "Auralogs"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Auralogs",
+    "shortDescription": "Install Auralogs SDKs and MCP access.",
+    "longDescription": "Auralogs helps Codex add production logging to a codebase, wire ingest keys safely, and prepare MCP access so AI agents can investigate logs without copy-paste.",
+    "developerName": "Auralogs",
+    "category": "Productivity",
+    "capabilities": [
+      "Codebase instrumentation",
+      "SDK setup",
+      "MCP setup guidance"
+    ],
+    "defaultPrompt": "Use $auralogs-sdk-setup to install Auralogs in this project."
+  }
+}

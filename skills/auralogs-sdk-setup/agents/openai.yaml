@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auralogs SDK Setup"
+  short_description: "Install Auralogs in a codebase"
+  default_prompt: "Use $auralogs-sdk-setup to install Auralogs in this project."
